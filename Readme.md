@@ -20,3 +20,6 @@ It provides a faster way to place orders with fewer clicks and lower latency.
 - Better fills vs web UI (in fast markets)
 
 ---
+
+<img width="1280" height="1106" alt="image" src="https://github.com/user-attachments/assets/7cd71ee2-2af7-4f75-9e4e-20a05932beda" />
+
